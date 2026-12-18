@@ -455,7 +455,7 @@ O que não roda fora do Mac é a **camada visual e de entrada** dos dois overlay
 4. **Teclas:** os `keyCode` do macOS (F10 = 109, aspas = 50/10) viram *virtual-key codes* do Windows (F10 = `VK_F10` 0x79, tecla à esquerda do 1 = `VK_OEM_3` 0xC0 no US ou `VK_OEM_7` 0xDE no ABNT2). Mapeie no config por plataforma.
 5. **Testar** com o jogo em **Janela sem bordas** (*Windowed Fullscreen*). Em tela cheia exclusiva (DirectX), nenhum overlay comum aparece por cima.
 
-Contribuições são bem-vindas.
+
 
 ---
 
