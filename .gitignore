@@ -1,0 +1,26 @@
+# ── credenciais e configuração pessoal (NUNCA subir) ──
+# config.json guarda o POESESSID, a sua conta e as posições dos overlays.
+# Quem clonar copia o config.example.json (o start.sh faz isso sozinho).
+config.json
+config.*.json
+!config.example.json
+*.tmp
+*.tmp[0-9]*
+
+# ── estado local dos overlays ──
+.overlay_state.json*
+
+# ── caches e saídas (podem conter dados da sua conta e do seu baú) ──
+.cache/
+.cache-offline/
+.stats_cache.json
+.items_cache.json
+output/
+output-offline/
+stash_dumps/
+*.log
+
+# ── ambiente ──
+.venv/
+__pycache__/
+.DS_Store

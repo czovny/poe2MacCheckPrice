@@ -1,0 +1,29 @@
+{
+ "stashes": [
+  {
+   "id": "a0",
+   "name": "Venda",
+   "type": "QuadStash",
+   "index": 0
+  },
+  {
+   "id": "a1",
+   "name": "Currency",
+   "type": "CurrencyStash",
+   "index": 1
+  },
+  {
+   "id": "a2",
+   "name": "Pasta",
+   "type": "Folder",
+   "index": 2,
+   "children": [
+    {
+     "id": "c1",
+     "name": "Mapas",
+     "type": "PremiumStash"
+    }
+   ]
+  }
+ ]
+}

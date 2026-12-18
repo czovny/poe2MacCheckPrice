@@ -1,0 +1,123 @@
+{
+ "_comment": "Preços FICTÍCIOS para o modo offline. search: lista de [valor, moeda] por nome/base; exchange: exalted por unidade.",
+ "search": {
+  "Astramentis": [
+   [
+    3,
+    "divine"
+   ],
+   [
+    3.2,
+    "divine"
+   ],
+   [
+    3.5,
+    "divine"
+   ],
+   [
+    4,
+    "divine"
+   ],
+   [
+    1100,
+    "exalted"
+   ]
+  ],
+  "Ingenuity": [
+   [
+    1,
+    "divine"
+   ],
+   [
+    1.1,
+    "divine"
+   ],
+   [
+    400,
+    "exalted"
+   ],
+   [
+    420,
+    "exalted"
+   ]
+  ],
+  "Morior Invictus": [
+   [
+    25,
+    "exalted"
+   ],
+   [
+    30,
+    "exalted"
+   ],
+   [
+    35,
+    "exalted"
+   ]
+  ],
+  "Sapphire Ring": [
+   [
+    60,
+    "exalted"
+   ],
+   [
+    75,
+    "exalted"
+   ],
+   [
+    90,
+    "exalted"
+   ],
+   [
+    1,
+    "divine"
+   ]
+  ],
+  "Lizardscale Boots": [
+   [
+    2,
+    "divine"
+   ],
+   [
+    2.5,
+    "divine"
+   ],
+   [
+    600,
+    "exalted"
+   ],
+   [
+    3000,
+    "chaos"
+   ],
+   [
+    50,
+    "regal"
+   ],
+   [
+    1,
+    "mirror-unknown"
+   ]
+  ],
+  "Spark": [
+   [
+    1,
+    "exalted"
+   ],
+   [
+    2,
+    "exalted"
+   ]
+  ]
+ },
+ "no_offers": [
+  "Waystone (Tier 15)"
+ ],
+ "exchange": {
+  "divine": 350,
+  "chaos": 0.12,
+  "alch": 0.05,
+  "regal": 0.3,
+  "greater-essence-of-battle": 4
+ }
+}

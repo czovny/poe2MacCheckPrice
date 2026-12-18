@@ -1,0 +1,14 @@
+{"result": [
+ {"id": "explicit", "label": "Explicit", "entries": [
+  {"id": "explicit.stat_3299347043", "text": "# to maximum Life", "type": "explicit"},
+  {"id": "explicit.stat_4220027924", "text": "#% to Cold Resistance", "type": "explicit"},
+  {"id": "explicit.stat_3372524247", "text": "#% to Fire Resistance", "type": "explicit"},
+  {"id": "explicit.stat_1671376347", "text": "#% to Lightning Resistance", "type": "explicit"},
+  {"id": "explicit.stat_3261801346", "text": "# to Dexterity", "type": "explicit"},
+  {"id": "explicit.stat_2250533757", "text": "#% increased Movement Speed", "type": "explicit"},
+  {"id": "explicit.stat_1379411836", "text": "# to all Attributes", "type": "explicit"}
+ ]},
+ {"id": "implicit", "label": "Implicit", "entries": [
+  {"id": "implicit.stat_4220027924", "text": "#% to Cold Resistance", "type": "implicit"}
+ ]}
+]}

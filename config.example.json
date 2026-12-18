@@ -1,0 +1,97 @@
+{
+  "_leia": "Copie para config.json e preencha os campos marcados PREENCHA. Detalhes no README.",
+  "league": "Conquerors of Wraeclast",
+  "api_base": "https://pathofexile2.com/api/trade",
+  "status": "securable",
+  "listings": 10,
+  "min_results": 10,
+  "mod_min_percent": 85,
+  "user_agent": "poe2-trade-tools/0.1 (uso pessoal)",
+  "poesessid": "",
+  "divine_in_exalted_fallback": 0,
+  "rate_cache_minutes": 30,
+  "cache_ttl_minutes": 60,
+  "min_request_interval_seconds": 2.0,
+  "max_retries": 2,
+  "max_items_per_scan": 150,
+  "price_from": "cheapest",
+  "copy_modifiers": [
+    "cmd"
+  ],
+  "copy_tap": "session",
+  "mouse_button": null,
+  "trigger_key": null,
+  "toggle_key": {
+    "code": [
+      50,
+      10
+    ],
+    "mods": []
+  },
+  "game_app": "Path of Exile",
+  "follow_game": true,
+  "overlay_seconds": 0,
+  "notify": false,
+  "panel_level": 25,
+  "panel_pos": null,
+  "panel_offset": null,
+  "debug_input": false,
+  "skip": {
+    "rarities": [
+      "Normal",
+      "Magic",
+      "Quest"
+    ],
+    "unidentified_rares": true,
+    "bases": [],
+    "only_rarities": [
+      "Rare",
+      "Unique"
+    ]
+  },
+  "stash": {
+    "source": "trade",
+    "trade": {
+      "account_name": "PREENCHA: SuaConta#1234",
+      "tab_tags": [
+        "PREENCHA: texto do nome da aba"
+      ],
+      "status": "any",
+      "max_results": 100,
+      "price_filter": {
+        "min": null,
+        "max": null,
+        "currency": "divine"
+      }
+    },
+    "legacy": {
+      "base_url": "https://www.pathofexile.com",
+      "path": "/character-window/get-stash-items",
+      "realm": "poe2",
+      "account_name": ""
+    },
+    "oauth": {
+      "base_url": "https://api.pathofexile.com",
+      "realm": "poe2",
+      "access_token": ""
+    },
+    "file": {
+      "folder": "stash_dumps"
+    }
+  },
+  "overlay": {
+    "scan_seconds": 60,
+    "rescan_key": {
+      "code": 109,
+      "mods": []
+    },
+    "panel_pos": null,
+    "toggle_key": {
+      "code": [
+        50,
+        10
+      ],
+      "mods": []
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+ "stash": {
+  "id": "a0",
+  "name": "Venda",
+  "type": "QuadStash",
+  "index": 0,
+  "items": [
+   {
+    "id": "fx0000Stel",
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "frameType": 3,
+    "name": "Astramentis",
+    "typeLine": "Stellar Amulet",
+    "baseType": "Stellar Amulet",
+    "identified": true,
+    "ilvl": 80,
+    "icon": "",
+    "explicitMods": [
+     "+90 to [Attributes|all Attributes]"
+    ]
+   },
+   {
+    "id": "fx0200Util",
+    "x": 2,
+    "y": 0,
+    "w": 2,
+    "h": 1,
+    "frameType": 3,
+    "name": "Ingenuity",
+    "typeLine": "Utility Belt",
+    "baseType": "Utility Belt",
+    "identified": true,
+    "ilvl": 80,
+    "icon": ""
+   },
+   {
+    "id": "fx0500Lame",
+    "x": 5,
+    "y": 0,
+    "w": 2,
+    "h": 3,
+    "frameType": 3,
+    "name": "Morior Invictus",
+    "typeLine": "Lamellar Mail",
+    "baseType": "Lamellar Mail",
+    "identified": true,
+    "ilvl": 80,
+    "icon": ""
+   },
+   {
+    "id": "fx0003Sapp",
+    "x": 0,
+    "y": 3,
+    "w": 1,
+    "h": 1,
+    "frameType": 2,
+    "name": "Doom Loop",
+    "typeLine": "Sapphire Ring",
+    "baseType": "Sapphire Ring",
+    "identified": true,
+    "ilvl": 80,
+    "icon": "",
+    "implicitMods": [
+     "+24% to [Resistances|Cold Resistance]"
+    ],
+    "explicitMods": [
+     "+38% to [Resistances|Cold Resistance]",
+     "+72 to maximum Life",
+     "+15% to [Resistances|Lightning Resistance]",
+     "+12 to [Dexterity|Dexterity]"
+    ]
+   },
+   {
+    "id": "fx0103Liza",
+    "x": 1,
+    "y": 3,
+    "w": 2,
+    "h": 2,
+    "frameType": 2,
+    "name": "Storm Stride",
+    "typeLine": "Lizardscale Boots",
+    "baseType": "Lizardscale Boots",
+    "identified": true,
+    "ilvl": 80,
+    "icon": "",
+    "explicitMods": [
+     {
+      "description": "30% increased Movement Speed",
+      "domain": "item",
+      "hash": "stat_2250533757",
+      "mods": []
+     },
+     "+85 to maximum Life",
+     "+41% to [Resistances|Fire Resistance]"
+    ],
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_2250533757",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3299347043",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_3372524247",
+        [
+         2
+        ]
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "id": "fx0303Emer",
+    "x": 3,
+    "y": 3,
+    "w": 1,
+    "h": 1,
+    "frameType": 2,
+    "name": "",
+    "typeLine": "Emerald Ring",
+    "baseType": "Emerald Ring",
+    "identified": false,
+    "ilvl": 80,
+    "icon": ""
+   },
+   {
+    "id": "fx0403Ruby",
+    "x": 4,
+    "y": 3,
+    "w": 1,
+    "h": 1,
+    "frameType": 1,
+    "name": "Ruby Ring of the Whelpling",
+    "typeLine": "Ruby Ring",
+    "baseType": "Ruby Ring",
+    "identified": true,
+    "ilvl": 80,
+    "icon": "",
+    "explicitMods": [
+     "+22% to [Resistances|Fire Resistance]"
+    ]
+   },
+   {
+    "id": "fx0503Plat",
+    "x": 5,
+    "y": 3,
+    "w": 2,
+    "h": 3,
+    "frameType": 0,
+    "name": "",
+    "typeLine": "Plate Vest",
+    "baseType": "Plate Vest",
+    "identified": true,
+    "ilvl": 80,
+    "icon": ""
+   },
+   {
+    "id": "fx0700Spar",
+    "x": 7,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "frameType": 4,
+    "name": "",
+    "typeLine": "Spark",
+    "baseType": "Spark",
+    "identified": true,
+    "ilvl": 80,
+    "icon": "",
+    "properties": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "18",
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

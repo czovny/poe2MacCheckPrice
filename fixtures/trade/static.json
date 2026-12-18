@@ -1,0 +1,12 @@
+{"result": [
+ {"id": "Currency", "label": "Currency", "entries": [
+  {"id": "exalted", "text": "Exalted Orb"},
+  {"id": "divine", "text": "Divine Orb"},
+  {"id": "chaos", "text": "Chaos Orb"},
+  {"id": "alch", "text": "Orb of Alchemy"},
+  {"id": "regal", "text": "Regal Orb"}
+ ]},
+ {"id": "Essences", "label": "Essences", "entries": [
+  {"id": "greater-essence-of-battle", "text": "Greater Essence of Battle"}
+ ]}
+]}

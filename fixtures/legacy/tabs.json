@@ -1,0 +1,25 @@
+{
+ "tabs": [
+  {
+   "n": "Venda",
+   "i": 0,
+   "type": "QuadStash"
+  },
+  {
+   "n": "Currency",
+   "i": 1,
+   "type": "CurrencyStash"
+  },
+  {
+   "n": "Mapas",
+   "i": 2,
+   "type": "PremiumStash"
+  },
+  {
+   "n": "Lixo",
+   "i": 3,
+   "type": "NormalStash",
+   "hidden": true
+  }
+ ]
+}

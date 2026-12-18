@@ -1,0 +1,39 @@
+{
+ "index": 2,
+ "name": "Mapas",
+ "type": "PremiumStash",
+ "items": [
+  {
+   "id": "fx0000Ways",
+   "x": 0,
+   "y": 0,
+   "w": 1,
+   "h": 1,
+   "frameType": 2,
+   "name": "Haunted Expanse",
+   "typeLine": "Waystone (Tier 15)",
+   "baseType": "Waystone (Tier 15)",
+   "identified": true,
+   "ilvl": 80,
+   "icon": "",
+   "explicitMods": [
+    "Area has patches of Burning Ground",
+    "+25% Monster Elemental Resistances"
+   ]
+  },
+  {
+   "id": "fx0100Spik",
+   "x": 1,
+   "y": 0,
+   "w": 1,
+   "h": 4,
+   "frameType": 3,
+   "name": "Daevata's Wind",
+   "typeLine": "Spiked Spear",
+   "baseType": "Spiked Spear",
+   "identified": true,
+   "ilvl": 80,
+   "icon": ""
+  }
+ ]
+}
